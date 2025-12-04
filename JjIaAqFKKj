@@ -1,0 +1,14 @@
+```python
+import random
+
+WORD_LIST = ['apple', 'banana', 'orange', 'grape', 'kiwi']
+
+def generate_random_sentence():
+    sentence = ''
+    for _ in range(5):
+        word = random.choice(WORD_LIST)
+        sentence += word + ' '
+    return sentence
+
+print(generate_random_sentence())
+```
